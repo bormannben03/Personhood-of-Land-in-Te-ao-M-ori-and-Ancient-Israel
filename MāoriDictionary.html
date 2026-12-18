@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A guide to Māori pronunciation</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "EB Garamond", sans-serif;
+            background: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            padding: 20px;
+            background: #0c7702e7;
+            color: white;
+            text-align: center;
+        }
+
+        .menu-row {
+            width: 100%;
+            max-width: 1600px;
+            box-sizing: border-box;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .sidebar {
+            display: grid;
+            justify-items: start;
+            padding: 0;
+        }
+
+        .sidebar summary {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 56px;
+            height: 48px;
+            padding: 0;
+            background: white;
+            border-radius: 0 0 8px 8px;
+            list-style: none;
+            cursor: pointer;
+        }
+
+        .sidebar summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .menu-icon {
+            display: grid;
+            gap: 5px;
+        }
+
+        .menu-icon span {
+            display: block;
+            width: 24px;
+            height: 2px;
+            background: #333;
+            border-radius: 2px;
+        }
+
+        .sidebar nav {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 12px 20px;
+            width: max-content;
+            max-width: calc(100vw - 24px);
+            box-sizing: border-box;
+            margin-top: 8px;
+            padding: 16px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px #0002;
+        }
+
+        .sidebar a {
+            color: #333;
+        }
+
+        main {
+            max-width: 1400px;
+            margin: 40px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+        }
+
+        a {
+            color: #333;
+        }
+
+        .sound-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 16px;
+            padding: 0;
+            list-style: none;
+        }
+
+        .sound-list li {
+            padding: 12px;
+            background: #f4f4f4;
+            border-radius: 8px;
+        }
+
+        .sound-list audio {
+            display: block;
+            width: 100%;
+            margin-top: 8px;
+        }
+
+        .dictionary-entry {
+            display: grid;
+            grid-template-columns: max-content 1fr;
+            column-gap: clamp(2rem, 15vw, 10rem);
+            row-gap: 12px;
+            margin: 24px 0 0;
+            padding: 16px;
+            background: #f4f4f4;
+            border-radius: 8px;
+        }
+
+        .dictionary-entry dt {
+            font-weight: bold;
+            margin: 0;
+            color: #0c7702e7;
+            font-size: clamp(0.8rem, 2.2vw, 1.5rem);
+        }
+
+        .dictionary-entry dd {
+            margin: 5px 0 0;
+            font-size: clamp(0.8rem, 2.2vw, 1.5rem);
+        }
+
+        .dictionary-entry audio {
+            display: block;
+            width: 100%;
+            max-width: 320px;
+            margin-top: 8px;
+        }
+
+        .dictionary-intro {
+            font-size: clamp(1.125rem, 2.6vw, 1.75rem);
+            line-height: 1.5;
+        }
+
+        @media (max-width: 600px) {
+            .menu-row {
+                padding: 0 12px;
+            }
+
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Māori dictionary</h1>
+    </header>
+
+    <div class="menu-row">
+        <aside>
+            <details class="sidebar">
+                <summary aria-label="Toggle navigation menu" title="Menu">
+                    <span class="menu-icon" aria-hidden="true">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </span>
+                </summary>
+                <nav aria-label="Main menu">
+                    <a href="Homepage.html">Homepage</a>
+                    <a href="MāoriPronunciation.html">Māori pronunciation</a>
+                    <a href="CreationStoriesAndEarthMothers.html">Creation stories and Earth Mothers</a>
+                    <a href="TheLandVomiting.html">The Land vomiting out its inhabitants</a>
+                    <a href="Bibliography.html">Bibliography</a>
+                </nav>
+            </details>
+        </aside>
+    </div>
+
+    <main>
+        <p class="dictionary-intro">Here you find in the te reo Māori words used in order of apperance with their pronunciation and meanings based on Te Aka Māori-English, English-Māori Dictionary and Index (2003) by John C. Moorfield and recoridngs by the Author.</p>
+        <dl class="dictionary-entry">
+            <dt><strong>Whakapapa</strong></dt>
+            <dd>(transitive verb) give history, (noun) genealogy
+                <audio controls preload="none" aria-label="Pronunciation of Whakapapa">
+                    <source src="Audio/whakapapa.m4a" type="audio/mp4">
+                    Your browser does not support audio playback.
+                </audio>
+            </dd>
+            <dt><strong>Tūpuna</strong></dt>
+            <dd>(noun) ancestors, grandparents (western dialect variation of tīpuna)
+                <audio controls preload="none" aria-label="Pronunciation of Tūpuna">
+                    <source src="Audio/tupuna.m4a" type="audio/mp4">
+                    Your browser does not support audio playback.
+                </audio>
+            </dd>
+            <dt><strong>Tūrangawaewae</strong></dt>
+            <dd>(noun) domicile, standing, place where one has the right to stand - place where one has rights of residence and belonging through kinship and whakapapa.
+                <audio controls preload="none" aria-label="Pronunciation of Tūrangawaewae">
+                    <source src="Audio/turangawaewae.m4a" type="audio/mp4">
+                    Your browser does not support audio playback.
+                </audio>
+            </dd>
+            <dt><strong>Motu</strong></dt>
+            <dd>(verb) (-hia,-kia) to sever, cut, cut off, set free, separate.
+                (noun) island, country, land, nation, clump of trees, ship - anything separated or isolated
+                <audio controls preload="none" aria-label="Pronunciation of Motu">
+                    <source src="Audio/motu.m4a" type="audio/mp4">
+                    Your browser does not support audio playback.
+                </audio>
+            </dd>
+            <dt><strong> Iwi</strong></dt>
+            <dd>(noun) extended kinship group, tribe, nation, people, nationality, race - often refers to a large group of people descended from a common ancestor and associated with a distinct territory
+                <audio controls preload="none" aria-label="Pronunciation of Iwi">
+                    <source src="Audio/iwi.m4a" type="audio/mp4">
+                    Your browser does not support audio playback.
+                </audio>
+            </dd>
+            <dt><strong> Atua</strong></dt>
+            <dd>(noun) ancestor with continuing influence, god, demon, supernatural being, deity, ghost, object of superstitious regard, strange being - although often translated as 'god' and now also used for the Christian God, this is a misconception of the real meaning. Many Māori trace their ancestry from atua in their whakapapa and they are regarded as ancestors with influence over particular domains. These atua also were a way of rationalising and perceiving the world. Normally invisible, atua may have visible representations
+                <audio controls preload="none" aria-label="Pronunciation of Atua">
+                    <source src="Audio/atua.m4a" type="audio/mp4">
+                    Your browser does not support audio playback.
+                </audio>
+            </dd>
+            <dt><strong>Raupatu </strong></dt>
+            <dd>(verb) to conquer, overcome, take without any right.
+                (noun) conquest, confiscation.
+                <audio controls preload="none" aria-label="Pronunciation of Raupatu">
+                    <source src="Audio/raupatu.m4a" type="audio/mp4">
+                    Your browser does not support audio playback.
+                </audio>
+            </dd>
+            <dt><strong>Pākehā</strong></dt>
+            <dd>(noun) New Zealander of European descent - probably originally applied to English-speaking Europeans living in Aotearoa/New Zealand. According to Mohi Tūrei, an acknowledged expert in Ngāti Porou tribal lore, the term is a shortened form of pakepakehā, which was a Māori rendition of a word or words remembered from a chant used in a very early visit by foreign sailors for raising their anchor (TP 1/1911:5). Others claim that pakepakehā was another name for tūrehu or patupairehe. Despite the claims of some non-Māori speakers, the term does not normally have negative connotations.
+                <audio controls preload="none" aria-label="Pronunciation of Pākehā">
+                    <source src="Audio/pakeha.m4a" type="audio/mp4">
+                    Your browser does not support audio playback.
+                </audio>
+            </dd>
+        </dl>
+        <a href="Homepage.html">Back to the main site</a>
+    </main>
+</body>
+</html>

@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "EB Garamond", sans-serif;
+            background: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            padding: 10px 20px;
+            background: #6a0000;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: clamp(1rem, 2vw, 1rem);
+        }
+
+        .page-layout {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            width: 100%;
+            max-width: 1600px;
+            box-sizing: border-box;
+            margin: 24px auto 40px;
+            padding: 0 24px;
+        }
+
+        .menu-row {
+            width: 100%;
+            max-width: 1600px;
+            box-sizing: border-box;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .sidebar {
+            display: grid;
+            justify-items: start;
+            padding: 0;
+        }
+
+        .sidebar summary {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 56px;
+            height: 48px;
+            padding: 0;
+            background: white;
+            border-radius: 0 0 8px 8px;
+            list-style: none;
+            cursor: pointer;
+        }
+
+        .sidebar summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .menu-icon {
+            display: grid;
+            gap: 5px;
+        }
+
+        .menu-icon span {
+            display: block;
+            width: 24px;
+            height: 2px;
+            background: #333;
+            border-radius: 2px;
+        }
+
+        .sidebar nav {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 12px 20px;
+            width: max-content;
+            max-width: calc(100vw - 24px);
+            box-sizing: border-box;
+            margin-top: 8px;
+            padding: 16px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px #0002;
+        }
+
+        .sidebar a {
+            color: #333;
+        }
+
+        main {
+            flex: 1;
+            min-width: 0;
+            box-sizing: border-box;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+        }
+
+        .feature-figure {
+            position: relative;
+            margin: 0 0 20px;
+        }
+
+        .feature-image {
+            display: block;
+            width: 100%;
+            height: clamp(280px, 40vw, 500px);
+            border-radius: 8px;
+            object-fit: cover;
+            object-position: center 70%;
+        }
+
+        .feature-overlay {
+            position: absolute;
+            right: 24px;
+            top: 24px;
+            left: 24px;
+            color: white;
+            text-shadow: 0 2px 8px #000;
+            pointer-events: none;
+        }
+
+        .feature-overlay h2 {
+            margin: 0;
+            font-size: clamp(2rem, 5vw, 3.75rem);
+            line-height: 1.1;
+        }
+
+        .feature-overlay p {
+            margin: 8px 0 0;
+            font-size: clamp(1rem, 2.2vw, 1.5rem);
+        }
+
+        .feature-figure figcaption {
+            margin-top: 8px;
+            color: #555;
+            font-size: 0.9em;
+            text-align: right;
+        }
+
+        .text-box {
+            margin: 20px 0;
+            padding: 20px;
+            background: #f4f4f4;
+            border-radius: 8px;
+        }
+
+        .text-box p {
+            margin: 0;
+        }
+
+        .section-heading {
+            margin: 0 0 12px;
+            font-size: 1.5em;
+            font-weight: bold;
+        }
+
+        .hebrew-heading {
+            font-family: "Times New Roman", serif;
+            font-size: 2em;
+        }
+
+        .split-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .split-layout section {
+            padding: 20px;
+            background: #f4f4f4;
+            border-radius: 8px;
+        }
+
+        @media (max-width: 600px) {
+            .menu-row {
+                padding: 0 12px;
+            }
+
+            .page-layout {
+                margin: 20px auto;
+                gap: 12px;
+                padding: 0 12px;
+            }
+
+            .split-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .feature-image {
+                height: 240px;
+            }
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Research Project Ben Bormann</h1>
+    </header>
+
+    <div class="menu-row">
+        <aside>
+            <details class="sidebar">
+                <summary aria-label="Toggle navigation menu" title="Menu">
+                    <span class="menu-icon" aria-hidden="true">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </span>
+                </summary>
+                <nav aria-label="Main menu">
+                    <a href="Homepage.html">Homepage</a>
+                    <a href="CreationStoriesAndEarthMothers.html">Creation stories and Earth Mothers</a>
+                    <a href="TheLandVomiting.html">The Land vomiting out its inhabitants</a>
+                    <a href="MāoriPronunciation.html">Māori pronunciation</a>
+                    <a href="MāoriDictionary.html">Māori dictionary</a>
+                    <a href="Bibliography.html">Bibliography</a>
+                </nav>
+            </details>
+        </aside>
+    </div>
+
+    <div class="page-layout">
+        <main>
+            <figure class="feature-figure">
+                <img class="feature-image" src="Pictures/Taranaki.jpg" alt="Mount Taranaki with a snow-covered summit beneath clouds">
+                <div class="feature-overlay">
+                    <h2>Personhood of Land</h2>
+                    <p>In Aotearoa and Ancient Israel</p>
+                </div>
+                <figcaption>Maunga Taranaki, one of the natural features considered a legal person
+                    Source: Author</figcaption>
+            </figure>
+            <div class="text-box">
+                <h2 class="section-heading">Introduction</h2>
+                    <p>The question of whether there is a connection in the way Māori understand the whenua (land) and the ancient Israelites understood the אְַדָמָה/ אֶרֶץ (land) has been on my mind since moving to Aotearoa (New Zealand) and engaging with Māori spirituality especially within the Anglican church, one prominent example is the “Benedicte Aotearoa” which calls for the “mountains and valleys, grassland and scree, glacier, avalanche, mist and snow” to give thanks to “our God” (Church of the province of New, 1989, p. 64)  . Studying the Hebrew and Christian Scriptures in an Aotearoa context opens up a new understanding from the perspective of an indigenous people, that one does not get in a German / western context. In the following I will explore these connections by looking at the te ao Māori beliefs, through myths, artifacts, modern writings and prophetic movements of the 19th century and Hebrew beliefs through the Hebrew Bible and rabbinic literature Aswell as modern interpretation of these ancient beliefs all the while comparing the two starting with a brief note on the words used in the resprective languages.</p>
+            </div>
+                <section id="overview" class="text-box">
+                    <h2 class="section-heading">Whenua</h2>
+                    <p>Whenua is the te reo Māori word for land, country, nation, ground, domain, afterbirth, and placenta (Te AKA, 2003) but it  is more than just that. Te Kooti Whenua Māori says “Whenua is part of the identity of tangata whenua. It is tūrangawaewae – the place where we come from, the place we belong to, the place where we can stand.” (Te Kooti Whenua Māori, 2020) tūrangawaewae is incredibly important for Māori and it is deeply connected with Whakapapa Te Kītohi Pikaahu, Bishop of te Tai Tokerau (2026) describes Whakapapa as earthing, an ancestral line that descends from you through your tūpuna into the whenua. Parts of the whenua or rather the motu are recognised as persons, with their own identity and human rights. In 2014 Te Uruwera was declared to be legal entity with all the rights, powers and liabilities of a legal person (Te Urewera Act 2014) New Zealand became the first country to recognise a natural feature as a person (Community law, 2019). In 2017 Te Awa Tupuna (the Whanganui River) was granted personhood (Te Awa Tupua Whanganui River Claims Settlement) Act 2017 and in 2025 Te Kāhui Tupuna ( Mount Taranaki and surrounding lands) was granted personhood (Te Pire Whakatupua mō Te Kāhui Tupua/Taranaki Maunga Collective Redress Bill, 2025). This understanding of natural features being a person and an ancestor to the local iwi  (Te Pire Whakatupua mō Te Kāhui Tupua/Taranaki Maunga Collective Redress Bill, 2025) is also apparent in the creation Myth where  Ranginui (the sky) and Papatūānuku (the earth) where separated by their children, important for the question of the personhood of land is the idea of the earth as a literal mother the personification of whenua. She gave birth to all the “lesser” atua and humans (Rev. Māori Marsden, 2003). </p>
+                </section>
+                <div class="text-box">
+                    <h2 class="section-heading hebrew-heading">אֶרֶץ & אְַדָמָה</h2>
+                    <p> אֶרֶץ is the Hebrew word for earth or land and is often used in connection with the physical Land of Israel (Kark,1989;Brown, Driver, Briggs, 1994). אֲדָמָה refers to the ground or soil of the earth (Brown, Driver, Briggs, 1994).</p>
+                </div>, 
+        </main>
+    </div>
+
+   
+</body>
+</html>

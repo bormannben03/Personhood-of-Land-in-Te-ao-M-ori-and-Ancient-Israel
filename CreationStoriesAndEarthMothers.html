@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creation stories and Earth Mothers</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "EB Garamond", sans-serif;
+            background: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            padding: 20px;
+            background: #6a0000;
+            color: white;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: clamp(1rem, 2vw, 1rem);
+        }
+
+        .menu-row {
+            width: 100%;
+            max-width: 1600px;
+            box-sizing: border-box;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .sidebar {
+            display: grid;
+            justify-items: start;
+            padding: 0;
+        }
+
+        .sidebar summary {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 56px;
+            height: 48px;
+            padding: 0;
+            background: white;
+            border-radius: 0 0 8px 8px;
+            list-style: none;
+            cursor: pointer;
+        }
+
+        .sidebar summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .menu-icon {
+            display: grid;
+            gap: 5px;
+        }
+
+        .menu-icon span {
+            display: block;
+            width: 24px;
+            height: 2px;
+            background: #333;
+            border-radius: 2px;
+        }
+
+        .sidebar nav {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 12px 20px;
+            width: max-content;
+            max-width: calc(100vw - 24px);
+            box-sizing: border-box;
+            margin-top: 8px;
+            padding: 16px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px #0002;
+        }
+
+        .sidebar a {
+            color: #333;
+        }
+
+        main {
+            max-width: 1400px;
+            box-sizing: border-box;
+            margin: 24px auto 40px;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+        }
+
+        .feature-figure {
+            position: relative;
+            margin: 0 0 20px;
+        }
+
+        .feature-image {
+            display: block;
+            width: 100%;
+            height: clamp(280px, 40vw, 500px);
+            border-radius: 8px;
+            object-fit: cover;
+            object-position: center center;
+        }
+
+        .feature-overlay {
+            position: absolute;
+            top: 24px;
+            right: 24px;
+            left: 24px;
+            color: white;
+            text-shadow: 0 2px 8px #000;
+            pointer-events: none;
+        }
+
+        .feature-overlay h2 {
+            margin: 0;
+            font-size: clamp(2rem, 5vw, 3.75rem);
+            line-height: 1.1;
+        }
+
+        .feature-figure figcaption {
+            margin-top: 8px;
+            color: #555;
+            font-size: 0.9em;
+            text-align: right;
+        }
+
+        .text-box {
+            margin: 20px 0;
+            padding: 20px;
+            background: #f4f4f4;
+            border-radius: 8px;
+        }
+
+        .text-box p {
+            line-height: 1.6;
+            margin: 0 0 1em;
+        }
+
+        .text-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        .text-box blockquote {
+            margin: 1em 0;
+            padding-left: 16px;
+            border-left: 3px solid #6a0000;
+            line-height: 1.6;
+        }
+
+        .text-box ol {
+            line-height: 1.6;
+            padding-left: 24px;
+        }
+
+        .scripture-reference {
+            margin: 1em 0;
+        }
+
+        .section-heading {
+            margin: 0;
+            font-size: 1.5em;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .menu-row {
+                padding: 0 12px;
+            }
+
+            main {
+                margin: 20px 12px;
+            }
+
+            .feature-image {
+                height: 240px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Research Project Ben Bormann</h1>
+    </header>
+
+    <div class="menu-row">
+        <aside>
+            <details class="sidebar">
+                <summary aria-label="Toggle navigation menu" title="Menu">
+                    <span class="menu-icon" aria-hidden="true">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </span>
+                </summary>
+                <nav aria-label="Main menu">
+                    <a href="Homepage.html">Homepage</a>
+                    <a href="TheLandVomiting.html">The Land vomiting out its inhabitants</a>
+                    <a href="MāoriPronunciation.html">Māori pronunciation</a>
+                    <a href="MāoriDictionary.html">Māori dictionary</a>
+                    <a href="Bibliography.html">Bibliography</a>
+                </nav>
+            </details>
+        </aside>
+    </div>
+
+    <main>
+        <figure class="feature-figure">
+            <img class="feature-image" src="Pictures/Ranginui and Papatūānuku.jpg" alt="Ranginui and Papatūānuku">
+            <div class="feature-overlay">
+                <h2>Creation stories and Earth Mothers</h2>
+            </div>
+            <figcaption>Lake Waikaremoana in Te Urewera, one of the natural features considered a legal person. Author 	Krzysztof Golik</figcaption>
+        </figure>
+
+        <div class="text-box">
+            <p>Creation stories are not straightforward in te ao Māori or Judaism. The Hebrew Bible tells the creation story twice, first by a priestly author(s) and then by a Yahwist (Collins, 2025). For the question of connection to the land by the ancient Israelites, I focus on the J account in Genesis 2,4 – 3,24. Here the focus is on the creation of Humanity. God forms <span lang="he">אָדָם</span> (<em>Adam</em>) from <span lang="he">אַדְמָה</span> (<em>Adamah</em>), the soil’s hummus. Then, when the human is placed in the garden, God wants to make a companion for the human, forming “out of the <span lang="he">אַדְמָה</span> all the wild beasts and all the birds of the sky” (Gen 2,19). The narrative then describes the expulsion from the garden that God created. Next in the narrative is a series of curses, among which is 3,19:</p>
+
+            <blockquote>
+                “Until you return to the ground—<br>
+                For from it you were taken.<br>
+                For dust you are,<br>
+                And to dust you shall return.”
+            </blockquote>
+
+            <p>Then follows 3,20, in which the human names his wife <span lang="he">חוה</span> (Eve) “because she was the mother of all.” This sounds the same as <span lang="he">חיה</span> (to life) according to Rashi (c.1075 – c.1105 CE). Ibn Ezra points out that the yod and the vav are interchangeable, strengthening the connection that this first woman was the mother of all living (c.1155 – c.1165 CE). Eve is understood as the primordial mother.</p>
+
+            <p>There is no definite date for J, as well as no definite answer where, how, and when the Pentateuch came together. Julius Wellhausen suggested the Documentary Hypothesis and dates J to the 9th century BCE (Albertz, 2018; Collins, 2025; Van Seters, 2013; Wellhausen, 1883). Hermann Gunkel suggested the same but said that the stories in Genesis are older than the re-modelling and formation of the text “J”, proposing that this process finished about 1200 BCE (Gunkel, 1901). Gerhard von Rad suggested that J should be dated to the reign of King Solomon, sometime in the 10th century BCE (Albertz 2018; Collins, 2025; Van Seters 2013). Weimar and Zenger date the Yehowist or Jerusalemites history to the early years of King Josiah’s reign (after 650BCE). Reinhard G Kratz dates a collection of stories that developed over a long period to the 7th century BCE (Albertz 2018). This variety of theories shows that, as Collins (2025) says, the dating of individual parts, or even what parts there are, is speculation. Perhaps Māori oral tradition can offer insight, in which we do not find a singular creation narrative but a variety of traditions that differ from iwi to iwi, passed down by whakapapa through the ages. Importantly, the main themes stay the same (Marsden, 2003 / Royal 2009):</p>
+
+            <ol>
+                <li>the movement from nothing/darkness to something/light.</li>
+                <li>the separation of earth and sky.</li>
+                <li>the work of the gods in fashioning the natural world (Royal, 2009).</li>
+            </ol>
+
+            <p>The second step is the separation of Ranginui and Papatūānuku. Papatūānuku is the personification of earth, wife of Rangi, and is perceived by tangata whenua as the primordial mother. Together, they birthed the atua of certain domains and humans. Papa and Rangi held each other in such an embrace that there was no room for their children nor light to enter. Their children conspired to push them apart. Rongōmātane failed, Tangaroa failed, but Tāne managed to separate them; thus, today the sky and the earth are separated by Tāne-mahuta (Royal, 2009; Grey, 1855).</p>
+
+            <p>What Marsden (2009) explains about whenua is important for the question at hand. It is the term, as before described, for both the earth and the afterbirth. This connection is, as Marsden says, “a constant reminder that we are born out of the womb of the primeval mother” (Marsden, 2009).</p>
+
+            <p>This is where we start to find crossover between ancient Israel and Aotearoa. The storytellers saw a connection between humans and the earth: we are either related to the earth through an atua in Papatūānuku, or through the first human, fashioned from the hummus of the earth. In both cases all humanity stems from a primeval mother. So, in both societies, we find an understanding that we will return to the earth from which we were made.</p>
+
+            <p>I already mentioned the passage in Genesis, but there are also clear mentions in:</p>
+
+            <div class="scripture-reference">
+                <p><strong>Job 1,21</strong></p>
+                <blockquote>“Naked came I out of my mother’s womb, and naked shall I return there”</blockquote>
+            </div>
+            <div class="scripture-reference">
+                <p><strong>Psalm 139</strong></p>
+                <blockquote>“My frame was not concealed from You when I was shaped in a hidden place, knit together in the recesses of the earth.”</blockquote>
+            </div>
+            <div class="scripture-reference">
+                <p><strong>Ecclesiastes 5:14</strong></p>
+                <blockquote>“The rich must depart just as they came. As they came out of their mother’s womb, so must they depart at last, naked as they came. They can take nothing of their wealth to carry with them.”</blockquote>
+            </div>
+            <div class="scripture-reference">
+                <p><strong>Sirach 40,1</strong></p>
+                <blockquote>“[..] and a heavy yoke is on Adam’s sons from the day of their exit from their mother’s womb until the day of return to the mother of all”</blockquote>
+            </div>
+            <div class="scripture-reference">
+                <p><strong>Wisdom 7,1;6</strong></p>
+                <blockquote>“I myself also am mortal like everyone, and a descendant of the first-formed individual born on earth and in the womb of a mother I was moulded into flesh”; but there is for all one entrance into life and the same way out”</blockquote>
+            </div>
+
+            <p>As for dating: Job is difficult to date because of the lack of reference to any historical events or people, as well as the variety of the literature within the book. Thus, the dating happens based on linguistic style and theme for the individual parts, as well as for the final date of its composition. Most scholars opt for an early post-exilic time between the seventh and fifth centuries (Collins, 2025; Newsom 1996).</p>
+
+            <p>Psalm 139 is part of Book V of the Psalms, generally dated to the post-exilic period due to its concern with Babylon, revenge against the unrighteous and loss of land, temple, and monarchy. There is no specific date for Psalm 139 but rather it was composed sometime after the exile. However, the findings of a Psalm Scroll from Qumran (IIQ5), containing most of the later third of the psalms, indicate that the final arrangement of these psalms was not fixed in the first century BCE (Collins 2025; McCann 1996; Brueggemann and Bellinger 2014).</p>
+
+            <p>Ben Sira and Song of Solomon are not part of the Protestant or Jewish canons but are in the canon of the Roman Catholic and many Eastern churches. Ben Sira was written in Hebrew in Jerusalem during the first quarter of the second century BCE (Collins 2025). Lastly, Wisdom of Solomon was written in Greek in the early part of the first century CE in Alexandria (Collins 2025).</p>
+
+            <p>A connection to returning to the earth mother can be seen in the practical example of an Ipu whenua [below]. Traditionally, Māori would bury the whenua (placenta) in the whenua (ground). This specific Ipu whenua has, as many ancient ones did, a kōhawaiwhai pattern made from hue (gourd plant). This pattern is connected with whakapapa and represents a direct descent from “Hine-ahu-one, the earth formed one” (Neich 1993; Te Papa 2006). From this practice comes the proverb “He taonga nō te whenua, me hoki anō ki te whenua” (What is given by the land should return to the land) (Te Papa 2006).</p>
+
+            <p>Interpreters of these ancient Israelite texts have often dismissed the possibility of a belief in an earth mother amongst ancient Israelites. They saw them as a metaphor or a stylistic borrowing from cultures around them (Hays 2012; McCann 1996). These texts, apart from the Genesis passages, are probably post exilic. However, the common factor is the type of literature: poetic wisdom literature rooted in the “J” narrative of creation and their idea of the earth as a mother.</p>
+
+            <p>To conclude this section, we can say that in both Māori and ancient Israelite traditions there is a primeval mother from which all humans descend and to which we will return.</p>
+        </div>
+        <a href="Homepage.html">Back to the main site</a>
+    </main>
+</body>
+</html>

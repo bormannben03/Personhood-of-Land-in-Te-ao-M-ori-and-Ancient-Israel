@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bibliography</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "EB Garamond", sans-serif;
+            background: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            padding: 20px;
+            background: #03088ef3;
+            color: white;
+            text-align: center;
+        }
+
+        .menu-row {
+            width: 100%;
+            max-width: 1600px;
+            box-sizing: border-box;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .sidebar {
+            display: grid;
+            justify-items: start;
+            padding: 0;
+        }
+
+        .sidebar summary {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 56px;
+            height: 48px;
+            padding: 0;
+            background: white;
+            border-radius: 0 0 8px 8px;
+            list-style: none;
+            cursor: pointer;
+        }
+
+        .sidebar summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .menu-icon {
+            display: grid;
+            gap: 5px;
+        }
+
+        .menu-icon span {
+            display: block;
+            width: 24px;
+            height: 2px;
+            background: #333;
+            border-radius: 2px;
+        }
+
+        .sidebar nav {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 12px 20px;
+            width: max-content;
+            max-width: calc(100vw - 24px);
+            box-sizing: border-box;
+            margin-top: 8px;
+            padding: 16px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px #0002;
+        }
+
+        .sidebar a {
+            color: #333;
+        }
+
+        main {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+        }
+
+        a {
+            color: #333;
+        }
+
+        .reference-list {
+            display: grid;
+            gap: 16px;
+            padding: 0;
+            list-style: none;
+        }
+
+        .reference-list li,
+        .reference-box {
+            padding: 16px;
+            background: #f4f4f4;
+            border-radius: 8px;
+            line-height: 1.6;
+        }
+
+        .reference-box {
+            min-height: 96px;
+        }
+
+        @media (max-width: 600px) {
+            .menu-row {
+                padding: 0 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Bibliography</h1>
+    </header>
+
+    <div class="menu-row">
+        <aside>
+            <details class="sidebar">
+                <summary aria-label="Toggle navigation menu" title="Menu">
+                    <span class="menu-icon" aria-hidden="true">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </span>
+                </summary>
+                <nav aria-label="Main menu">
+                    <a href="Homepage.html">Homepage</a>
+                    <a href="MāoriPronunciation.html">Māori pronunciation</a>
+                    <a href="MāoriDictionary.html">Māori dictionary</a>
+                    <a href="CreationStoriesAndEarthMothers.html">Creation stories and Earth Mothers</a>
+                    <a href="TheLandVomiting.html">The Land vomiting out its inhabitants</a>
+                </nav>
+            </details>
+        </aside>
+    </div>
+
+    <main>
+        <h2>Primary Sources</h2>
+        <ul class="reference-list">
+            <li>Aaron Ben Moses ben Asher, ca. 930, Tanakh (תנ"ך), Jewish Publication Society, THE JPS TANAKH: Gender-Sensitive Edition, Jewish Publication Society, Melrose Park</li>
+            <li>Jacob Heberley, ca. 1900, Ipu ewe, Wellington</li>
+            <li>Rabbi Yehuda HaNasi, ca 200, Mishnach (משנה), Kulp, Joshua, Jewish Publication Society</li>
+            <li>Te Awa Tupua (Whanganui River Claims Settlement) Act 2017, 2017, Te Awa Tupua (Whanganui River Claims Settlement) Act 2017, Wellington</li>
+            <li>Te Pire Whakatupua mō Te Kāhui Tupua/Taranaki Maunga Collective Redress Bill, 2025, Te Pire Whakatupua mō Te Kāhui Tupua/Taranaki Maunga Collective Redress Bill, Wellington</li>
+            <li>Te Urewera Act 2014, 2014, Te Urewera Act 2014, Wellington</li>
+            <li>Unknown, Septuagint, Pietersma, Wright, Albert, Benajmin, /, G, A New English Translation of the Septuagint with Alternate Texts, Oxford University Press, New York / Oxford</li>
+            <li>Wiremu Maihi Te Rangikāheke / Sir George Grey, 1855, Polynesian mythology and ancient traditional history of the New Zealand race, as furnished by their priests and chiefs. Murray, London</li>
+        </ul>
+        <h2>Secondary Sources</h2>
+        <h3>Books</h3>
+        <ul class="reference-list">
+            <li>Brueggemann; Bellinger JR, Walter; William, /; H, 2014, Psalms, Cambridge University Press, Cambridge</li>
+            <li>Collins, John, Joseph, 2025, A short Introduction to the Hebrew Bible, Augsburg Fortress Press, 4th, Augsburg</li>
+            <li>Gunkel, Hermann, 1901, Die Sagen der Genesis, Vandenhoeck, Göttingen</li>
+            <li>Ibn Ezra, Abraham, c.1155 – c.1165 CE, Sefer Bereishis: from the Five Books of the Torah: translated into English / [Avrohom Yosef Davis, editor]., Davis, Avrohom, Yosef, Metsudah Publications Lakewood, Seidenfeld ed.</li>
+            <li>Levine, Baruch, A, 1998, The JPS Torah Commentary Leviticus, Jewish Publication Society, Philadelphia / New York / Jerusalem</li>
+            <li>Mardsen, Māori, 2003, The Woven Universe: Selected Writings of Rev. Māori Marsden, Estate of Rev Māori Marsden</li>
+            <li>Milgrom, Jacob, 1990, The JPS Torah Commentary Numbers, Jewish Publication Society, Philadelphia / New York</li>
+            <li>Neich, Roger, 1993, Painted histories: early Māori figurative painting, Auckland University Press, Auckland</li>
+            <li>Tigay, Jeffrey, H, 1996, The JPS Torah Commentary Deuteronomy, Philadelphia</li>
+            <li>Van Seters, John, 2013, The Yahwist: A Historian of Israelite Origins, Pennsylvania State University Press, University Park</li>
+            <li>Wellhausen, Julius, 1905, Prolegomena zur Geschichte Israels, Druck und Verlag von Georg Reimer, 6th, Berlin</li>
+            <li>Yitzchaki (Rashi), Schlomo, c.1075 – c.1105 CE, Pentateuch with Targum Onkelos, Haphtaroth and prayers for Sabbath and Rashi's commentary / translated into English and annotated by M. Rosenbaum and A. M. Silbermann in collaboration with A. Blashki and L. Joseph., Rosenbaum; Silberman, Morris; Abraham, /; Moritz, Shapiro, Vallentine and Co, London</li>
+        </ul>
+        <h3>Journal Papers</h3>
+        <ul class="reference-list">
+            <li>Albertz, Rainer, 2018, THE RECENT DISCUSSION ON THE FORMATION OF THE PENTATEUCH/HEXATEUCH, National Association of Professors of Hebrew, 59, 65-92</li>
+            <li>Drake, L, 2024, The Māori and Ancient near Eastern Pantheons in the Context of Genesis 1 in te reo Māori, Religions, 15</li>
+            <li>Gane, R.E, 2022, HOLY LAND FOR HOLY ISRAELITE PEOPLE IN THEIR ANCIENT NEAR EASTERN CONTEXT, Journal of Asia Adventist Seminary, 23, 32-64</li>
+            <li>Hays, Cristopher, B, 2012, “My Beloved Son, Come and Rest in Me”: Job’s Return to His Mother’s Womb (Job 1:21a) in Light of Egyptian Mythology, Vetus Testamentum, 62, 607-621</li>
+            <li>Kark, Ruth, 1998, LAND-GOD MAN: CONCEPTS OF LAND OWNERSHIP IN TRADITIONAL CULTURES AND IN ERETZ ISRAEL, Proceedings of the World Congress of Jewish Studies, DIVISION B, VOLUME II:, 347-354</li>
+        </ul>
+        <h3>Chapters</h3>
+        <ul class="reference-list">
+            <li>Clements, Ronald, E, 1998, Deuteronomy, New interpreter's Bible. Volume II: Numbers, Deuteronomy, introduction to narrative literature, Joshua, Judges, Ruth 1&amp;2 Samuel, Abingdon, Nashville</li>
+            <li>Dozeman, Thomas, B, 1998, Numbers, New interpreter's Bible. Volume II: Numbers, Deuteronomy, introduction to narrative literature, Joshua, Judges, Ruth 1&amp;2 Samuel, Abingdon, Nashville</li>
+            <li>Kaiser Jr, Walter, Clinton, 1994, Leviticus, New interpreter's Bible. Volume I: General &amp; Old Testament Articles, Genesis, Exodus, Leviticus, Abingdon, Nashville</li>
+            <li>McCann, JR, J, Clinton, 1996, The Book of Psalms, New interpreter's Bible. Volume IV: The first book of Maccabees, the second book of Maccabees, introduction to Hebrew poetry, the book of Job, the book of Psalms, Abingdon, Nashville</li>
+            <li>Newsom, Carol, A, 1996, The Book of Job, New interpreter's Bible. Volume IV: The first book of Maccabees, the second book of Maccabees, introduction to Hebrew poetry, the book of Job, the book of Psalms, Abingdon, Nashville</li>
+            <li>Pikaahu, Te Kītohi, 2026, Foreword, Whatua te Kākahu: Christianity, the Māori World and Colonialism in Aotearoa New Zealand, Carpenter, Haami, Ballantyne, Samuel, Bradford, Tony, Te Herenga Waka Universtiy Press, Wellington</li>
+        </ul>
+        <h3>Other</h3>
+        <ul class="reference-list">
+            <li>Golik, Krzysztof, 2017, Lake Waikaremoana 01</li>
+            <li>Community Law, 2017, Legal personality for maunga, awa and other natural features of the land, https://communitylaw.org.nz/community-law-manual/chapter-2-maori-land/legal-personality-for-maunga-awa-and-other-natural-features-of-the-land/</li>
+            <li>Moorfield, John, C, 2003, Te Aka Māori Dictionary, https://maoridictionary.co.nz/</li>
+            <li>Shock, James, 2005, Whanganui River</li>
+            <li>Te Kāhui Tupua, 2025, Te Kāhui tupua, https://tekahuitupua.nz/</li>
+            <li>Te Kooti Whenua Māori, 2020, Whenua Māori land, https://www.xn--morilandcourt-wqb.govt.nz/en/maori-land</li>
+            <li>Te Papa, 2006, Whenua to whenua, https://collections.tepapa.govt.nz/topic/1437</li>
+        </ul>
+        <a href="Homepage.html">Back to the main site</a>
+    </main>
+</body>
+</html>

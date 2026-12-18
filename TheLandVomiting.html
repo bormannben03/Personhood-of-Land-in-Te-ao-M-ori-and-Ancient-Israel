@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Land vomiting out its inhabitants</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "EB Garamond", sans-serif;
+            background: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            padding: 20px;
+            background: #6a0000;
+            color: white;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: clamp(1rem, 2vw, 1rem);
+        }
+
+        .menu-row {
+            width: 100%;
+            max-width: 1600px;
+            box-sizing: border-box;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .sidebar {
+            display: grid;
+            justify-items: start;
+            padding: 0;
+        }
+
+        .sidebar summary {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 56px;
+            height: 48px;
+            padding: 0;
+            background: white;
+            border-radius: 0 0 8px 8px;
+            list-style: none;
+            cursor: pointer;
+        }
+
+        .sidebar summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .menu-icon {
+            display: grid;
+            gap: 5px;
+        }
+
+        .menu-icon span {
+            display: block;
+            width: 24px;
+            height: 2px;
+            background: #333;
+            border-radius: 2px;
+        }
+
+        .sidebar nav {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 12px 20px;
+            width: max-content;
+            max-width: calc(100vw - 24px);
+            box-sizing: border-box;
+            margin-top: 8px;
+            padding: 16px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px #0002;
+        }
+
+        .sidebar a {
+            color: #333;
+        }
+
+        main {
+            max-width: 1400px;
+            box-sizing: border-box;
+            margin: 24px auto 40px;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+        }
+
+        .feature-figure {
+            position: relative;
+            margin: 0 0 20px;
+        }
+
+        .feature-image {
+            display: block;
+            width: 100%;
+            height: clamp(280px, 40vw, 500px);
+            border-radius: 8px;
+            object-fit: cover;
+            object-position: center 70%;
+        }
+
+        .feature-overlay {
+            position: absolute;
+            top: 24px;
+            right: 24px;
+            left: 24px;
+            color: white;
+            text-shadow: 0 2px 8px #000;
+            pointer-events: none;
+        }
+
+        .feature-overlay h2 {
+            margin: 0;
+            font-size: clamp(2rem, 5vw, 3.75rem);
+            line-height: 1.1;
+        }
+
+        .feature-figure figcaption {
+            margin-top: 8px;
+            color: #555;
+            font-size: 0.9em;
+            text-align: right;
+        }
+
+        .text-box {
+            margin: 20px 0;
+            padding: 20px;
+            background: #f4f4f4;
+            border-radius: 8px;
+        }
+
+        .text-box p {
+            line-height: 1.6;
+            margin: 0 0 1em;
+        }
+
+        .text-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        .text-box blockquote {
+            margin: 1em 0;
+            padding-left: 16px;
+            border-left: 3px solid #6a0000;
+            line-height: 1.6;
+        }
+
+        .scripture-reference {
+            margin: 1em 0;
+        }
+
+        .section-heading {
+            margin: 0;
+            font-size: 1.5em;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .menu-row {
+                padding: 0 12px;
+            }
+
+            main {
+                margin: 20px 12px;
+            }
+
+            .feature-image {
+                height: 240px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Research Project Ben Bormann</h1>
+    </header>
+
+    <div class="menu-row">
+        <aside>
+            <details class="sidebar">
+                <summary aria-label="Toggle navigation menu" title="Menu">
+                    <span class="menu-icon" aria-hidden="true">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </span>
+                </summary>
+                <nav aria-label="Main menu">
+                    <a href="Homepage.html">Homepage</a>
+                    <a href="CreationStoriesAndEarthMothers.html">Creation stories and Earth Mothers</a>
+                    <a href="TheLandVomiting.html">The Land vomiting out its inhabitants</a>
+                    <a href="MāoriPronunciation.html">Māori pronunciation</a>
+                    <a href="MāoriDictionary.html">Māori dictionary</a>
+                    <a href="Bibliography.html">Bibliography</a>
+                    
+                </nav>
+            </details>
+        </aside>
+    </div>
+
+    <main>
+        <figure class="feature-figure">
+            <img class="feature-image" src="Pictures/Whanganui river.jpg" alt="Whanganui River">
+            <div class="feature-overlay">
+                <h2>The Land vomiting out its Inhabitants</h2>
+            </div>
+            <figcaption>Whanganui River, one of the natural features considered a legal person. Author James Schock</figcaption>
+        </figure>
+        
+        <div class="text-box">
+            <p>As I have mentioned on the home page (under “whenua”), tangata whenua not only have a mythological concept of the whenua through Papatūānuku, but to this day hold parts of the whenua as their ancestors, treating it as living persons that can express themselves and even have the right to vote. Their communication is expressed through the iwi and, in the case of te Kāhui tupua, through a statutory body, i.e. humans (Te Kāhui tupuna, 2025).</p>
+
+            <p>When we look to ancient Israel, there are passages where the land acts as a person and is an active member of the relationship between God and Israel. (I encourage to read the full passages)</p>
+
+            <div class="scripture-reference">
+                <p><strong>Leviticus 18,28</strong></p>
+                <blockquote>“So let not the land spew you out for defiling it, as it spewed out the nation that came before you”</blockquote>
+            </div>
+            <div class="scripture-reference">
+                <p><strong>Numbers 16, 32</strong></p>
+                <blockquote>“[…]the earth opened its mouth and swallowed them up with their households, all Korah’s people and all their possessions.”</blockquote>
+            </div>
+            <div class="scripture-reference">
+                <p><strong>Deuteronomy 8, 6-8</strong></p>
+                <blockquote>
+                    “Therefore, keep the commandments of the ETERNAL your God: walk in God’s ways and show reverence.<br>
+                    For the ETERNAL your God is bringing you into a good land, a land with streams and springs and fountains issuing from plain and hill;<br>
+                    a land of wheat and barley, of vines, figs, and pomegranates, a land of olive trees and honey;<br>
+                    a land where you may eat food without stint, where you will lack nothing; a land whose rocks are iron and from whose hills you can mine copper.”
+                </blockquote>
+            </div>
+            <div class="scripture-reference">
+                <p><strong>Deuteronomy 27, 2-9</strong></p>
+                <blockquote>
+                    “2 As soon as you have crossed the Jordan into the land that the ETERNAL your God is giving you, you shall set up large stones.<br>
+                    […]<br>
+                    9 Moses and the Levitical priests spoke to all Israel, saying: Silence! Hear, O Israel! Today you have become the people of the ETERNAL your God:”
+                </blockquote>
+            </div>
+            <div class="scripture-reference">
+                <p><strong>2. Chronicles 7, 14</strong></p>
+                <blockquote>“When My people, who bear My name, humble themselves, pray, and seek My favor and turn from their evil ways, I will hear in My heavenly abode and forgive their sins and heal their land.”</blockquote>
+            </div>
+            <div class="scripture-reference">
+                <p><strong>Pirkei Avot 5,6</strong></p>
+                <blockquote>“Ten things were created on the eve of the Sabbath at twilight, and these are they: [1] the mouth of the earth, […]”</blockquote>
+            </div>
+
+            <p>As for the dating of these texts, there are again no clear dates and much debate on the proposed dates. I will briefly summarize the proposed dates.</p>
+
+            <p>Leviticus is commonly associated with P, which is placed in the post-exilic period. But it would be unwise to assign a precise date for the ‘creation’ of Leviticus. It is, as are all the other texts of the Torah, a work that has changed throughout history. The text has some parts that are ancient and some that are clearly from an exilic and post-exilic period. This is certainly the case for the Holiness code in which Leviticus 18 is situated.</p>
+
+            <p>Numbers are commonly suggested to be made up of J E and P (and sometimes D) material, if those scholars follow the Documentary Hypothesis. Again, the book of Numbers is not written by one author but brought together from different literary sources, so a date is hard to set. There is no agreed date for these individual sources, editors, and redactors. I have dated J in the section on creation. E is most dated to the 8th century (Collins 2025; Dozeman 1998; Milgrom 1990), and I have dated P earlier and I will give a date for D now.</p>
+
+            <p>Deuteronomy is most dated to the late 7th or 6th century BCE because of its identification with the scrolls found by Josiah in 622. It focuses on cult centralisation and monotheism, both of which are seen as a reaction against assimilation into surrounding cultures and a reflection on the events that led to the destruction of the Temple in 586 (Collins 2025; Clement 1998; Tigay 1996). Tigay notes that much of the material seems older and doesn't reflect the demographic makeup of 7th century Judah (Tigay 1996). On the other hand, there are also mentions of developments from the early reign of King Josiah (Clement 1998). Chronicles are dated to the post-exilic period after 400 BCE. Pirkei Avot was composed sometime between the end of the 2nd century CE and the beginning of the 3rd century CE in Israel.</p>
+
+            <p>In these texts we either see the land acting in a way that a person would, swallowing people and spitting them out, or as a member of a tricovenental relationship between God: the people and the land. Only when Israel enters the land does the covenant come into effect and they become the people of God (Block, 2021 Gane, 2022). The Torah also has stipulations for treating the land correctly, keeping it holy, and not defiling the land, as that would breach the covenant. Some examples are Lev 18; Numbers 35; Deuteronomy 30. It is treated as a person, would be treated in the case of 2. Chronicles, or likely to be understood as a metaphor in Isaiah 62, 4. In later times, there is still an understanding that the land holds some properties of a living being, seen in the case of Prikei avot and the creation of the mouth of the earth. However, this is mostly seen in the mystic parts of Judaism.</p>
+
+            <p>In conclusion, the texts show that there are similarities in the way tangata whenua, and the ancient Israelites understood the land. In the discussion about the earth mother, these notions of personhood were not confined to a certain period. However, here we have a clear concentration of the notion of personhood regarding the land in texts that are concerned with possession of land from the exilic and post-exilic periods. This rise in thoughts around the land is also seen when tangata whenua started to experience raupatu whenua at the hands of Pākehā. I would, however, suggest that in te ao Māori there is a much deeper appreciation for the land as a person rather than the brief survey of Ancient Israelite sources shows.</p>
+        </div>
+         <a href="Homepage.html">Back to the main site</a>
+    </main>
+</body>
+</html>

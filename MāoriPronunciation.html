@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A guide to Māori pronunciation</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "EB Garamond", sans-serif;
+            background: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            padding: 20px;
+            background: #0c7702e7;
+            color: white;
+            text-align: center;
+        }
+        .menu-row {
+            width: 100%;
+            max-width: 1600px;
+            box-sizing: border-box;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .sidebar {
+            display: grid;
+            justify-items: start;
+            padding: 0;
+        }
+
+        .sidebar summary {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 56px;
+            height: 48px;
+            padding: 0;
+            background: white;
+            border-radius: 0 0 8px 8px;
+            list-style: none;
+            cursor: pointer;
+        }
+
+        .sidebar summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .menu-icon {
+            display: grid;
+            gap: 5px;
+        }
+
+        .menu-icon span {
+            display: block;
+            width: 24px;
+            height: 2px;
+            background: #333;
+            border-radius: 2px;
+        }
+
+        .sidebar nav {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 12px 20px;
+            width: max-content;
+            max-width: calc(100vw - 24px);
+            box-sizing: border-box;
+            margin-top: 8px;
+            padding: 16px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px #0002;
+        }
+
+        .sidebar a {
+            color: #333;
+        }
+
+
+        main {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+        }
+
+        a {
+            color: #333;
+        }
+
+        .sound-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 16px;
+            padding: 0;
+            list-style: none;
+        }
+
+        .sound-list li {
+            padding: 12px;
+            background: #f4f4f4;
+            border-radius: 8px;
+        }
+
+        .sound-list audio {
+            display: block;
+            width: 100%;
+            margin-top: 8px;
+        }
+
+        @media (max-width: 600px) {
+            .menu-row {
+                padding: 0 12px;
+            }
+
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Māori pronunciation</h1>
+    </header>
+
+    <div class="menu-row">
+        <aside>
+            <details class="sidebar">
+                <summary aria-label="Toggle navigation menu" title="Menu">
+                    <span class="menu-icon" aria-hidden="true">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </span>
+                </summary>
+                <nav aria-label="Main menu">
+                    <a href="Homepage.html">Homepage</a>
+                    <a href="CreationStoriesAndEarthMothers.html">Creation stories and Earth Mothers</a>
+                    <a href="TheLandVomiting.html">The Land vomiting out its inhabitants</a>
+                    <a href="MāoriDictionary.html">Māori dictionary</a>
+                    <a href="Bibliography.html">Bibliography</a>
+                </nav>
+            </details>
+        </aside>
+    </div>
+
+    <main>
+        <p>Listen to recordings of Māori vowel and consonant sounds.</p>
+
+        <h2>Vowels</h2>
+        <ul class="sound-list">
+            <li>a<audio controls preload="none" aria-label="Audio for a" src="__MACOSX/a.mp3"></audio></li>
+            <li>ā<audio controls preload="none" aria-label="Audio for ā" src="__MACOSX/a%E2%95%A0%C3%A4.mp3"></audio></li>
+            <li>e<audio controls preload="none" aria-label="Audio for e" src="__MACOSX/e.mp3"></audio></li>
+            <li>ē<audio controls preload="none" aria-label="Audio for ē" src="__MACOSX/e%E2%95%A0%C3%A4.mp3"></audio></li>
+            <li>i<audio controls preload="none" aria-label="Audio for i" src="__MACOSX/i.mp3"></audio></li>
+            <li>ī<audio controls preload="none" aria-label="Audio for ī" src="__MACOSX/i%E2%95%A0%C3%A4.mp3"></audio></li>
+            <li>o<audio controls preload="none" aria-label="Audio for o" src="__MACOSX/o.mp3"></audio></li>
+            <li>ō<audio controls preload="none" aria-label="Audio for ō" src="__MACOSX/o%E2%95%A0%C3%A4.mp3"></audio></li>
+            <li>u<audio controls preload="none" aria-label="Audio for u" src="__MACOSX/u.mp3"></audio></li>
+            <li>ū<audio controls preload="none" aria-label="Audio for ū" src="__MACOSX/u%E2%95%A0%C3%A4.mp3"></audio></li>
+        </ul>
+
+        <h2>Consonants</h2>
+        <ul class="sound-list">
+            <li>h<audio controls preload="none" aria-label="Audio for h" src="__MACOSX/h.mp3"></audio></li>
+            <li>k<audio controls preload="none" aria-label="Audio for k" src="__MACOSX/k.mp3"></audio></li>
+            <li>m<audio controls preload="none" aria-label="Audio for m" src="__MACOSX/m.mp3"></audio></li>
+            <li>n<audio controls preload="none" aria-label="Audio for n" src="__MACOSX/n.mp3"></audio></li>
+            <li>ng<audio controls preload="none" aria-label="Audio for ng" src="__MACOSX/ng.mp3"></audio></li>
+            <li>p<audio controls preload="none" aria-label="Audio for p" src="__MACOSX/p.mp3"></audio></li>
+            <li>r<audio controls preload="none" aria-label="Audio for r" src="__MACOSX/r.mp3"></audio></li>
+            <li>t<audio controls preload="none" aria-label="Audio for t" src="__MACOSX/t.mp3"></audio></li>
+            <li>w<audio controls preload="none" aria-label="Audio for w" src="__MACOSX/w.mp3"></audio></li>
+            <li>wh<audio controls preload="none" aria-label="Audio for wh" src="__MACOSX/wh.mp3"></audio></li>
+        </ul>
+
+        <a href="Homepage.html">Back to the main site</a>
+    </main>
+</body>
+</html>
